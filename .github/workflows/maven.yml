@@ -83,7 +83,7 @@ jobs:
       env:
         TOMCAT_USERNAME: ${{ secrets.TOMCAT_USERNAME }} # git secret의 TOMCAT 사용자 명 run에서 사용
         TOMCAT_PASSWORD: ${{ secrets.TOMCAT_PASSWORD }} # git secret의 TOMCAT 비밀번호 run에서 사용
-        TOMCAT_URL: 'https://camera-voter-acorn.ngrok-free.dev/manager/text'
+        TOMCAT_URL: 'https://enclose-cadillac-nastily.ngrok-free.dev/manager/text'
 
       run: |
         mvn tomcat:redeploy \
